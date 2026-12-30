@@ -1,7 +1,7 @@
 # 2027 US Healthcare, Clinical & Biotech Jobs
 
 <p align="center">
-  <img src="https://img.shields.io/badge/44%20US%20Jobs-2563EB?style=for-the-badge" alt="44 US Jobs">
+  <img src="https://img.shields.io/badge/51%20US%20Jobs-2563EB?style=for-the-badge" alt="51 US Jobs">
   <img src="https://img.shields.io/badge/Updated-2026--12--30-10B981?style=for-the-badge" alt="Updated 2026-12-30">
   <a href="https://corebox.fyi/go/job-autofill?s=2027-Healthcare-Jobs&utm_source=github&utm_medium=readme_badge&utm_campaign=2027-Healthcare-Jobs">
     <img src="https://img.shields.io/badge/Chrome%20Extension-1--Click%20Autofill%20%26%20ATS%20Match-0B2299?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Job Autofill Chrome Extension">
@@ -11,14 +11,14 @@
   </a>
 </p>
 
-Daily updated list of US Healthcare, Clinical Operations, Biotech, Life Sciences, and Digital Health openings. Every link points directly to the employer's application portal. Listings are synced every 12 hours (last synced: 2026-12-30 18:25 UTC) and filtered to US-eligible roles posted within the last 120 days.
+Daily updated list of US Healthcare, Clinical Operations, Biotech, Life Sciences, and Digital Health openings. Every link points directly to the employer's application portal. Listings are synced every 12 hours (last synced: 2026-12-30 18:34 UTC) and filtered to US-eligible roles posted within the last 120 days.
 
 ### Browse US Positions
 
-- [All US Openings](README.md) (44 active: [Featured Health & Biotech Employers](#featured-employers), [All Companies](#all-companies))
+- [All US Openings](README.md) (51 active: [Featured Health & Biotech Employers](#featured-employers), [All Companies](#all-companies))
 - [Internships](INTERNSHIPS.md) (0 active)
-- [New Grad & Entry-Level](NEW_GRAD.md) (2 active)
-- [Remote (US)](REMOTE.md) (20 active)
+- [New Grad & Entry-Level](NEW_GRAD.md) (3 active)
+- [Remote (US)](REMOTE.md) (24 active)
 - [Closed & Archived](ARCHIVE.md) (0 archived)
 - [Structured JSON Feed](data/jobs.json)
 
@@ -53,6 +53,8 @@ Daily updated list of US Healthcare, Clinical Operations, Biotech, Life Sciences
 | <strong>Periodic Labs</strong> | Laboratory Technician | Menlo Park, CA | $45–$67/hr | <a href="https://jobs.ashbyhq.com/periodic-labs/50a878d1-f9a6-4234-950d-f18d73c65c47/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 25d |
 | <strong>Equip</strong> | Fully Licensed Therapist- Remote (Pennsylvania) | Pennsylvania (Remote) | $71k–$92k | <a href="https://jobs.ashbyhq.com/equip/e0c6657c-ea61-4909-b6c5-9728db985d53/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 26d |
 | <strong>Etched</strong> | Lab Technician (Contractor) | San Jose, CA | $40–$80/hr | <a href="https://jobs.ashbyhq.com/Etched/7349bab7-ab3a-4943-8e78-645148304b0e/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 26d |
+| <strong>Array Behavioral Care</strong> | Medical Director of Inpatient Psychiatry | Illinois (Remote) | - | <a href="https://jobs.ashbyhq.com/array-behavioral-care/f08b0505-baff-4dee-a312-dcbb93c4d251/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 28d |
+| <strong>Lexeotx</strong> | Clinical Trial Manager | New York, NY (Remote) | $130k–$155k | <a href="https://jobs.lever.co/lexeotx/33e1cb63-4c46-42c5-85c8-ffc37435160f"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 29d |
 | <strong>Mindrobotics</strong> | Hardware Lab Technician, Additive Manufacturing | Palo Alto, CA | - | <a href="https://jobs.ashbyhq.com/mindrobotics/9c9bcfac-3ee9-4b5a-b34c-4ae75989b0d6/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 29d |
 | <strong>Equip</strong> | Telehealth Family Nurse Practitioner - Eating Disorders (PST-Remote) | Remote, US +8 | $110k–$150k | <a href="https://jobs.ashbyhq.com/equip/69add376-ce00-4f3a-adad-e44e8e685743/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 30d |
 | <strong>Equip</strong> | Telehealth Physician Assistant - Eating Disorders (Pacific Time Zone - Remote) | Remote, US +9 | $110k–$150k | <a href="https://jobs.ashbyhq.com/equip/b7221aba-3937-4194-bba6-ba19b3002261/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 30d |
@@ -60,6 +62,7 @@ Daily updated list of US Healthcare, Clinical Operations, Biotech, Life Sciences
 | <strong>Pearlhealth</strong> | Senior Medical Director, Clinical Performance | New York, NY (Remote) | - | <a href="https://jobs.ashbyhq.com/pearlhealth/f5477a3a-faec-4af1-8c60-a38102363724/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 35d |
 | <strong>Equip</strong> | Telehealth Family Nurse Practitioner- Eating Disorders (CST-Remote) | Remote, US +13 | $110k–$150k | <a href="https://jobs.ashbyhq.com/equip/faf0947c-0f0a-4291-b536-a04501391bc0/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 39d |
 | <strong>Equip</strong> | Telehealth Physician Assistant - Eating Disorders (CST-Remote) | Remote, US +16 | $110k–$150k | <a href="https://jobs.ashbyhq.com/equip/b744ac15-f134-4203-adc9-5a86e5e9a4ae/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 39d |
+| <strong>Amma Inc.</strong> | Telehealth Physician | United States (Remote) | - | <a href="https://jobs.ashbyhq.com/amma/5e12cbe5-d513-44be-b36d-9e30d3364094/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 40d |
 | <strong>Equip</strong> | Fully Licensed Therapist- Remote (Illinois) | Illinois +1 (Remote) | $71k–$92k | <a href="https://jobs.ashbyhq.com/equip/9e377861-90ce-4ba0-bfc4-da3320761a0c/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 40d |
 | <strong>Hinge Health</strong> | Clinical Product Consultant (PT) | San Francisco, CA | $102k–$200k | <a href="https://jobs.ashbyhq.com/hinge-health/b2688bb6-cc2c-45eb-8ff0-a0fcdadb811f/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 40d |
 | <strong>Iambic Therapeutics</strong> | Associate Scientist II or Senior Associate Scientist, Immunology | San Diego, CA | $75k–$110k | <a href="https://jobs.ashbyhq.com/iambic-therapeutics/df644329-cee8-4d71-8bdf-8976d857e597/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 43d |
@@ -71,10 +74,14 @@ Daily updated list of US Healthcare, Clinical Operations, Biotech, Life Sciences
 | <strong>Marianaminerals</strong> | Lab Technician | Moab, UT | - | <a href="https://jobs.ashbyhq.com/marianaminerals/2187a2aa-9029-4694-9471-8d70a0e4ae9a/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 54d |
 | <strong>Kineticsystems</strong> | Member of Clinical Staff | San Francisco, CA +1 | $150k–$250k | <a href="https://jobs.ashbyhq.com/kineticsystems/3c143e89-c597-447b-bbbc-c879000681b9/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 55d |
 | <strong>Equip</strong> | Fully Licensed Therapist - Eating Disorder (Remote Hawaii) | Hawaii (Remote) | $71k–$95k | <a href="https://jobs.ashbyhq.com/equip/01bf13f3-0a8f-4cea-b324-a14436c6c225/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 57d |
+| <strong>Array Behavioral Care</strong> | Join Our Talent Community - Clinical Roles | Remote, US | - | <a href="https://jobs.ashbyhq.com/array-behavioral-care/b4d50256-9c6c-4f8b-a078-75076a18e7f1/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 58d |
+| <strong>Npowermedicine</strong> | Clinical Research Coordinator/DHS II - Traverse City, MI/Grand Rapids 10.28.2026 | Traverse City, MI | $99k–$149k | <a href="https://jobs.lever.co/npowermedicine/0731e6d9-c724-4a4f-8dfe-4acfe8f0271b"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 62d |
 | <strong>Forus</strong> | Life Sciences Deployment Strategist | New York, NY | $150k–$270k | <a href="https://jobs.ashbyhq.com/forus/4327b4af-a942-40fd-b42e-294e977ce001/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 68d |
 | <strong>Equip</strong> | Fully Licensed Therapist- Remote (North Dakota) | North Dakota (Remote) | $71k–$92k | <a href="https://jobs.ashbyhq.com/equip/de964de0-249f-4653-820b-97133f80b4df/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 70d |
+| <strong>Lexeotx</strong> | Scientist I/II, Modality Engineering | New York, NY | $111k–$150k | <a href="https://jobs.lever.co/lexeotx/ac1993d3-3b8f-448a-b249-3654acb350a0"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 70d |
 | <strong>Eliseai</strong> | Growth Strategy, Senior Associate \| Healthcare | New York, NY | - | <a href="https://jobs.ashbyhq.com/EliseAI/329fce06-5fe8-4dbd-935e-c2eae06b7f53/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 71d |
 | <strong>Insitro</strong> | Vice President, Regulatory Affairs | San Francisco, CA | - | <a href="https://jobs.ashbyhq.com/insitro/ef3fa58b-1782-4ee2-b917-c8b075bdd9be/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 71d |
+| <strong>Sunwatercapital</strong> | Strategic Account Executive (US) — Pharma & Biotech | North Bethesda, MD | $80k–$120k | <a href="https://jobs.lever.co/sunwatercapital/43f7a142-456f-487b-9f0b-c70a175d4e98"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 71d |
 | <strong>Eliseai</strong> | Partner Development Manager \| Healthcare | New York, NY | - | <a href="https://jobs.ashbyhq.com/EliseAI/5905dd79-717e-47ce-8888-90a4db4a41ca/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 74d |
 | <strong>Equip</strong> | Fully Licensed Therapist- Remote (Mississippi) | Mississippi (Remote) | $71k–$92k | <a href="https://jobs.ashbyhq.com/equip/f0698021-fa55-4012-acd7-2e54d8daeeea/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 74d |
 | <strong>Equip</strong> | Float Therapist - Remote | Remote, US | $110k–$120k | <a href="https://jobs.ashbyhq.com/equip/5609e4b4-c060-4ba9-b23b-1a23219cc726/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 76d |
